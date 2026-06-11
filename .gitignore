@@ -6,3 +6,6 @@ data/cache/
 
 # Fetch logs
 data/*.log
+
+# Claude Code harness files
+.claude/
