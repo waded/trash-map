@@ -1,0 +1,8 @@
+# Large source dataset (re-downloadable from OpenAddresses)
+data/ada_addresses.csv
+
+# Per-address API response cache (regenerable, large)
+data/cache/
+
+# Fetch logs
+data/*.log
